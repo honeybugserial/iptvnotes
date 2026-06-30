@@ -1,0 +1,157 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ABC.us@East" tvg-chno="5" group-title="Local",5 KSTP (ABC)
+http://41.205.93.154/ABC/index.m3u8
+#EXTINF:-1 tvg-id="Fox.us@East" tvg-chno="9" group-title="Local",9 KMSP (FOX)
+http://84.17.50.102/fox/index.m3u8
+#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" tvg-chno="16" group-title="Sports",16 Big Ten Network
+http://23.237.104.106:8080/USA_BTN/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us@East" tvg-chno="21" group-title="Kids",21 Disney Junior
+http://23.237.104.106:8080/USA_DISNEY_JUNIOR/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-chno="22" group-title="Kids",22 Disney XD
+http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8
+#EXTINF:-1 tvg-id="FX.us@East" tvg-chno="27" group-title="Entertainment",27 FX
+http://23.237.104.106:8080/USA_FX/index.m3u8
+#EXTINF:-1 tvg-id="MSNOW.us@SD" tvg-chno="31" group-title="News",31 MS NOW (MSNBC)
+http://41.205.93.154/MSNBC/index.m3u8
+#EXTINF:-1 tvg-id="CNBC.us@SD" tvg-chno="32" group-title="News",32 CNBC
+http://rezofoot.tv/CNBC/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-chno="34" group-title="Kids",34 Disney Channel
+https://cors-proxy.cooks.fyi/http://212.5.144.156:8080/disney/index.m3u8
+#EXTINF:-1 tvg-id="Lifetime.us@East" tvg-chno="35" group-title="Entertainment",35 Lifetime
+http://rezofoot.tv/LIFETIME/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.us@East" tvg-chno="36" group-title="Kids",36 Nickelodeon
+http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1 tvg-id="Freeform.us@East" tvg-chno="37" group-title="Entertainment",37 Freeform
+http://190.11.225.124:5000/live/freeform_hd/playlist.m3u8
+#EXTINF:-1 tvg-id="TVLand.us@East" tvg-chno="38" group-title="Entertainment",38 TV Land
+http://185.246.209.113/TVLandHD/index.m3u8
+#EXTINF:-1 tvg-id="Oxygen.us@East" tvg-chno="42" group-title="Entertainment",42 Oxygen
+http://198.58.104.90:8989/oxygen/index.m3u8
+#EXTINF:-1 tvg-id="BET.us@East" tvg-chno="43" group-title="Entertainment",43 BET
+http://41.205.93.154/BET-EN/index.m3u8
+#EXTINF:-1 tvg-id="VH1.us@East" tvg-chno="44" group-title="Entertainment",44 VH1
+http://rezofoot.tv/VH1/index.m3u8
+#EXTINF:-1 tvg-id="MTV.us@East" tvg-chno="45" group-title="Entertainment",45 MTV
+http://198.58.104.90:8989/mtv/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.us@East" tvg-chno="47" group-title="Documentary",47 National Geographic
+http://rezofoot.tv/NATIONAL-GEOGRAPHIC/index.m3u8
+#EXTINF:-1 tvg-id="SYFY.us@East" tvg-chno="50" group-title="Entertainment",50 Syfy
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1 tvg-id="E.us@East" tvg-chno="52" group-title="Entertainment",52 E!
+http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1 tvg-id="Bravo.us@East" tvg-chno="54" group-title="Entertainment",54 Bravo
+http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:-1 tvg-id="USANetwork.us@East" tvg-chno="57" group-title="Entertainment",57 USA Network
+http://185.246.209.113/DISCOVERYHD/index.m3u8
+#EXTINF:-1 tvg-id="AMC.us@EastHD" tvg-chno="59" group-title="Entertainment",59 AMC
+http://23.239.31.26:8989/amc/index.m3u8
+#EXTINF:-1 tvg-id="ParamountNetwork.us@East" tvg-chno="60" group-title="Entertainment",60 Paramount Network
+http://rezofoot.tv/PARAMOUNT-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="FXX.us@East" tvg-chno="65" group-title="Entertainment",65 FXX
+http://23.237.104.106:8080/USA_FXX/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.us@East" tvg-chno="66" group-title="Entertainment",66 Comedy Central
+http://23.237.104.106:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 tvg-id="History.us@East" tvg-chno="68" group-title="Documentary",68 History
+http://84.17.50.102/history/index.m3u8
+#EXTINF:-1 tvg-id="AE.us@East" tvg-chno="71" group-title="Entertainment",71 A&E
+http://23.239.31.26:8989/aande/index.m3u8
+#EXTINF:-1 tvg-id="MTV2.us@East" tvg-chno="76" group-title="Entertainment",76 MTV2
+http://198.58.104.90:8989/mtv2/index.m3u8
+#EXTINF:-1 tvg-id="HallmarkChannel.us@East" tvg-chno="78" group-title="Entertainment",78 Hallmark Channel
+http://23.237.104.106:8080/USA_HALLMARK/index.m3u8
+#EXTINF:-1 tvg-id="CMT.us@East" tvg-chno="88" group-title="Entertainment",88 CMT
+http://23.237.104.106:8080/USA_CMT/index.m3u8
+#EXTINF:-1 tvg-id="WeTV.us@East" tvg-chno="97" group-title="Entertainment",97 WE tv
+https://streamer1.nexgen.bz/WE_TV/index.m3u8
+#EXTINF:-1 tvg-id="MotorTrend.us@SD" tvg-chno="99" group-title="Documentary",99 Motor Trend
+http://185.246.209.113/MotorTrendHD/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.us@East" tvg-chno="100" group-title="Kids",100 Nick Jr
+http://84.17.50.102/nickjr/index.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.us@East" tvg-chno="106" group-title="Kids",106 Nicktoons
+http://41.205.93.154/NICKTOONS/index.m3u8
+#EXTINF:-1 tvg-id="QVC2.us@SD" tvg-chno="110" group-title="Shopping",110 QVC2
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
+#EXTINF:-1 tvg-id="QVC.us@SD" tvg-chno="113" group-title="Shopping",113 QVC
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
+#EXTINF:-1 tvg-id="JewelryTV.us@SD" tvg-chno="115" group-title="Shopping",115 Jewelry Television
+https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
+#EXTINF:-1 tvg-id="Revolt.us@SD" tvg-chno="116" group-title="Entertainment",116 Revolt
+http://23.237.104.106:8080/USA_REVOLT/index.m3u8
+#EXTINF:-1 tvg-id="BBCAmerica.us@East" tvg-chno="120" group-title="Entertainment",120 BBC America
+http://23.239.31.26:8989/bbcamerica/index.m3u8
+#EXTINF:-1 tvg-id="SmithsonianChannel.us@East" tvg-chno="123" group-title="Documentary",123 Smithsonian Channel
+http://185.246.209.113/SmithsonianHD/index.m3u8
+#EXTINF:-1 tvg-id="FYI.us@East" tvg-chno="126" group-title="Entertainment",126 FYI
+http://185.246.209.113/FYIHD/index.m3u8
+#EXTINF:-1 tvg-id="Reelz.us@SD" tvg-chno="128" group-title="Entertainment",128 REELZ
+http://23.237.104.106:8080/USA_REELZ/index.m3u8
+#EXTINF:-1 tvg-id="HSN.us@East" tvg-chno="129" group-title="Shopping",129 HSN
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
+#EXTINF:-1 tvg-id="Fuse.us@East" tvg-chno="131" group-title="Entertainment",131 Fuse
+http://23.237.104.106:8080/USA_FUSE/index.m3u8
+#EXTINF:-1 tvg-id="RFDTV.us@SD" tvg-chno="138" group-title="Lifestyle",138 RFD TV
+https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8
+#EXTINF:-1 tvg-id="TBNInspire.us@SD" tvg-chno="149" group-title="Religious",149 TBN Inspire
+https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8
+#EXTINF:-1 tvg-id="ImpactNetwork.us@SD" tvg-chno="151" group-title="Religious",151 Impact Network
+https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.us@SD" tvg-chno="157" group-title="Entertainment",157 Crime + Investigation
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+#EXTINF:-1 tvg-id="HSN2.us@SD" tvg-chno="158" group-title="Shopping",158 HSN2
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
+#EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-chno="159" group-title="Shopping",159 ShopLC
+https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
+#EXTINF:-1 tvg-id="IFC.us@East" tvg-chno="162" group-title="Entertainment",162 IFC
+http://23.237.104.106:8080/USA_IFC/index.m3u8
+#EXTINF:-1 tvg-id="BETHer.us@East" tvg-chno="175" group-title="Entertainment",175 BET Her
+http://41.205.93.154/BETHER/index.m3u8
+#EXTINF:-1 tvg-id="Charge.us@SD" tvg-chno="190" group-title="Entertainment",190 Charge!
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:-1 tvg-id="MeTV.us@SD" tvg-chno="194" group-title="Entertainment",194 MeTV
+https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8
+#EXTINF:-1 tvg-id="Movies.us@SD" tvg-chno="195" group-title="Entertainment",195 Movies!
+https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
+#EXTINF:-1 tvg-id="Roar.us@SD" tvg-chno="200" group-title="Entertainment",200 Roar
+https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
+#EXTINF:-1 tvg-id="PBSKids.us@SD" tvg-chno="202" group-title="Kids",202 PBS Kids
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="QVC3.us@SD" tvg-chno="209" group-title="Shopping",209 QVC3
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
+#EXTINF:-1 tvg-id="TUDN.us@SD" tvg-chno="246" group-title="Spanish",246 TUDN
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-chno="247" group-title="Spanish",247 ESPN Deportes
+http://origin.thetvapp.to/hls/espn-deportes/mono.m3u8
+#EXTINF:-1 tvg-id="FoxDeportes.us@SD" tvg-chno="248" group-title="Spanish",248 Fox Deportes
+https://cors-proxy.cooks.fyi/http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8
+#EXTINF:-1 tvg-id="TVAsia.us@SD" tvg-chno="301" group-title="International",301 TV Asia
+https://amg00206-amg00206c1-distrotv-us-6886.playouts.now.amagi.tv/24-25-6886.m3u8
+#EXTINF:-1 tvg-id="JBS.us@SD" tvg-chno="380" group-title="Religious",380 JBS
+http://uni8rtmp.tulix.tv:1935/shalomtv-pc/smil:shalomtv.smil/master.m3u8
+#EXTINF:-1 tvg-id="ESPNU.us@SD" tvg-chno="402" group-title="Sports",402 ESPNU
+http://23.237.104.106:8080/USA_ESPNU/index.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us@SD" tvg-chno="406" group-title="Sports",406 Tennis Channel
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
+#EXTINF:-1 tvg-id="OutdoorChannel.us@HD" tvg-chno="410" group-title="Sports",410 Outdoor Channel
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
+#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-chno="413" group-title="Sports",413 RACER Network
+https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
+#EXTINF:-1 tvg-id="Showtime.us@East" tvg-chno="561" group-title="Entertainment",561 Showtime
+http://23.237.104.106:8080/USA_SHOWTIME/index.m3u8
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-chno="621" group-title="Entertainment",621 Starz
+http://23.237.104.106:8080/USA_STARZ/index.m3u8
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-chno="622" group-title="Premium",622 Starz (Pacific)
+http://23.237.104.106:8080/USA_STARZ/index.m3u8
+#EXTINF:-1 tvg-id="StarzComedy.us@East" tvg-chno="624" group-title="Entertainment",624 Starz Comedy
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-id="StarzCinema.us@East" tvg-chno="625" group-title="Entertainment",625 Starz Cinema
+http://23.237.104.106:8080/USA_STARZ_CINEMA/index.m3u8
+#EXTINF:-1 tvg-id="StarzKidsFamily.us@East" tvg-chno="626" group-title="Kids",626 Starz Kids & Family
+http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+#EXTINF:-1 tvg-id="TheWordNetwork.us@SD" tvg-chno="695" group-title="Religious",695 The Word Network
+https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-chno="696" group-title="News",696 Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-id="AXSTV.us@SD" tvg-chno="770" group-title="Music",770 AXS TV
+http://23.239.31.26:8989/axstv/index.m3u8
+#EXTINF:-1 tvg-id="MTVLive.us@SD" tvg-chno="794" group-title="Music",794 MTVLIVE
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
